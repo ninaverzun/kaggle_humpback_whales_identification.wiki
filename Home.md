@@ -7,4 +7,4 @@ The challenge was taken as part of my studies for a Masters degree in **Computer
 I've done transfer learning and orchestration. 
 **Main results for the method and architectures I've tried are presented in the following table:**
 
-
+![](https://github.com/ninaverzun/kaggle_humpback_whales_identification/blob/main/Results.jpg)
