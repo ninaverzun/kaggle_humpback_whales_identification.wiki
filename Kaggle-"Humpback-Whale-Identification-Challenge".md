@@ -8,3 +8,6 @@ The challenge was taken as part of an academic course, part of my Masters degree
 **Results for the methods and architectures I've utilized are presented in the following table:**
 
 ![](https://github.com/ninaverzun/kaggle_humpback_whales_identification/blob/main/Results.jpg)
+
+Kaggle's leaderboard scores for this challenge:
+![](https://github.com/ninaverzun/kaggle_humpback_whales_identification/blob/main/Kaggle_Leaderboard_Results.jpg)
