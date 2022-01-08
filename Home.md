@@ -4,8 +4,7 @@ Welcome to the kaggle_humpback_whales_identification wiki!
 
 The challenge was taken as part of my studies for a Masters degree in **Computer Science in the "Open University of Israel"**.
 
-I've done transfer learning and orchestration. Network architecture I've tried as part of the challenge:
+I've done transfer learning and orchestration. 
+**Main results for the method and architectures I've tried are presented in the following table:**
 
-1) Resnet50 		image size: 100*100, optimizer: Adam
-2) InceptionResnetV2 	image size: 128*128, optimizer: Adam
-3) Xception 	        image size: 128*128, optimizer: Adam
+
